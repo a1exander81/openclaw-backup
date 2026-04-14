@@ -1,0 +1,12 @@
+{
+  "name": "clawmimoto-bot",
+  "version": "1.0.0",
+  "description": "RightClaw Trading Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "openclaw": "^2026.4.9"
+  }
+}
